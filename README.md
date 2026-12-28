@@ -80,6 +80,7 @@
 - [SmolAgents Tutorials](https://github.com/huggingface/smolagents) – Examples of code-first agent development.
 - [Learn Agentic Patterns](https://learnagenticpatterns.com/) – Interactive curriculum covering agentic AI design patterns, including planning, tool use, and multi-step workflows.
 - [Yople](https://yople.org/) – Practice cases for reviewing agent delegation, handoffs and approval decisions against worked answers.
+- [AgentCV blueprints](https://github.com/intronode/agentcv-blueprints) – Editable TEAM.md templates for five multi-agent team shapes (roles, what a human decides, rules, cadence), with two worked examples.
 
 ## Related Awesome Lists
 
